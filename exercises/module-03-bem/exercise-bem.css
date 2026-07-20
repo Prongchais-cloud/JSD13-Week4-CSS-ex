@@ -53,3 +53,8 @@
   border: 2px solid #ccc;
   padding: 16px;
 }
+
+.card--active {
+  border: 2px solid blue;
+  padding: 16px;
+}
