@@ -23,7 +23,7 @@
       --secondary : #2cc2b6;
       --accent: #54d4a8;
       --bg: #86e495;
-      --text: #caa11a;
+      --text: #ca691a;
    }
 
    body {
@@ -34,8 +34,10 @@
 
    .site-header {
       background: var(--primary);
-      padding: 2rem;
+      padding: 1rem 0 2rem 0;
       color: white;
+      text-align: center;
+      font-size: 2rem;
    }
 
    .site-header a {
